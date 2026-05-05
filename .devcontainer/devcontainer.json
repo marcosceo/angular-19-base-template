@@ -1,0 +1,30 @@
+{
+  "name": "Angular 19 Workspace",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "forwardPorts": [4200],
+  "portsAttributes": {
+    "4200": {
+      "label": "Angular Development Server",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "npm install -g @angular/cli@19 && npm install",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [
+        "Angular.ng-template",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "mikael.Angular-BeastCode",
+        "pkief.material-icon-theme",
+        "johnpapa.angular2",
+        "formulahendry.auto-rename-tag",
+        "dzhavat.bracket-pair-toggler",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  }
+}
